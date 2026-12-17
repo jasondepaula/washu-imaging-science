@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>PhD in Imaging Science | McKelvey School of Engineering | WashU</title>
+  <meta name="description" content="WashU's PhD in Imaging Science: one of only two imaging science PhD programs in the U.S. Fully funded, interdisciplinary, taught by McKelvey Engineering and School of Medicine faculty.">
+  <meta name="theme-color" content="#060606">
+  <link rel="icon" href="images/washu-logo.svg">
+  <!--
+    Fonts: WashU's brand uses IvyStyle Sans via Adobe Fonts (licensed to washu.edu only).
+    Inter Tight + JetBrains Mono provide a clean, technical sans/mono pairing.
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=12">
+</head>
+<body>
+
+<a class="skip" href="#overview">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="https://engineering.washu.edu/" aria-label="McKelvey School of Engineering at WashU">
+      <img src="images/washu-logo-white.svg" alt="WashU" width="120" height="29">
+      <span class="brand-div"></span>
+      <span class="brand-school">McKelvey School<br>of Engineering</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Page sections">
+      <a href="#overview">Program</a>
+      <a href="#research">Research</a>
+      <a href="#curriculum">Curriculum</a>
+      <a href="#people">People</a>
+      <a href="#funding">Funding</a>
+      <a href="#apply">Admissions</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-red nav-cta" href="https://gradadmit.wustl.edu/apply/?sr=4503835c-76a0-44d8-b086-00f19e2bb810">Apply</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO: ASCII CAMERA ============ -->
+<section class="hero" id="top" aria-label="PhD in Imaging Science">
+  <div class="hero-sticky">
+    <canvas id="ascii" aria-hidden="true"></canvas>
+
+    <!-- viewfinder HUD -->
+    <div class="hud" aria-hidden="true">
+      <span class="corner tl"></span><span class="corner tr"></span>
+      <span class="corner bl"></span><span class="corner br"></span>
+      <div class="hud-top">
+        <span><i class="rec"></i>IMG_SCI.RAW</span>
+        <span id="hudMode">MODE · OPTICAL</span>
+      </div>
+      <div class="hud-bottom">
+        <span id="hudF">ƒ/16</span>
+        <span id="hudFocus">FOCUS ∞</span>
+        <span>ISO 1853</span>
+        <span id="hudBits">0 B</span>
+      </div>
+    </div>
+
+    <div class="hero-flank left" id="flankL">
+      <span class="mono">01 / 02</span>
+      <p>One of only two imaging science PhD programs in the U.S.</p>
+    </div>
+    <div class="hero-flank right" id="flankR">
+      <span class="mono">125 YRS</span>
+      <p>of WashU leadership in imaging, from X-ray to PET to AI.</p>
+    </div>
+
+    <div class="scroll-cue" id="scrollCue">
+      <span class="mono">Scroll to focus</span>
+      <span class="cue-line"></span>
+    </div>
+
+    <div class="tagline" id="tagline">
+      <h1>
+        <span class="kicker mono">WashU · PhD in Imaging Science</span>
+        <span class="tl-line" data-scramble="Behind every image">Behind every image</span>
+        <span class="tl-line tl-accent" data-scramble="is data.">is data.</span>
+      </h1>
+      <p class="tl-sub">Learn to capture it, reconstruct it, and read it.</p>
+      <div class="tl-ctas">
+        <a class="btn btn-red" href="https://gradadmit.wustl.edu/apply/?sr=4503835c-76a0-44d8-b086-00f19e2bb810">Start your application</a>
+        <a class="btn btn-ghost" href="#overview">Explore the program</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol class="wrap">
+    <li><a href="https://engineering.washu.edu/">Home</a></li>
+    <li><a href="https://engineering.washu.edu/academics/index.html">Academics</a></li>
+    <li><a href="https://engineering.washu.edu/academics/programs/index.html">Academic Programs</a></li>
+    <li aria-current="page">PhD in Imaging Science</li>
+  </ol>
+</nav>
+
+<!-- ============ OVERVIEW ============ -->
+<section class="section" id="overview">
+  <div class="wrap">
+    <div class="overview-grid">
+      <div class="reveal">
+        <p class="eyebrow">PhD in Imaging Science</p>
+        <h2 class="display">One of two imaging science PhD programs in the U.S.</h2>
+      </div>
+      <div class="overview-copy reveal">
+        <p class="lead">Imaging science covers the physics that creates a signal, the instruments that capture it, and the math and machine learning that turn it into something a clinician, a scientist or a machine can act on.</p>
+        <p>The program is taught jointly by faculty from the <strong>McKelvey School of Engineering</strong> and the <strong>School of Medicine</strong>. Students work on cancer diagnosis, neuroimaging, advanced microscopy and augmented reality, among other areas.</p>
+        <a class="link-arrow" href="https://engineering.washu.edu/academics/programs/imaging-science/Program-and-application.html">Program and application details</a>
+      </div>
+    </div>
+
+    <dl class="facts reveal">
+      <div><dt>Degree</dt><dd>Doctor of Philosophy</dd></div>
+      <div><dt>Typical length</dt><dd>About 5 years</dd></div>
+      <div><dt>Credits</dt><dd>72 beyond the bachelor's</dd></div>
+      <div><dt>Funding</dt><dd>Tuition, health insurance and a 12-month stipend</dd></div>
+      <div><dt>Fall deadline</dt><dd>December 1, 11:59 p.m. ET</dd></div>
+      <div><dt>Students</dt><dd>73 PhD students</dd></div>
+      <div><dt>Faculty</dt><dd>61 full-time, from engineering and medicine</dd></div>
+      <div><dt>Campuses</dt><dd>Danforth and Medical</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ RESEARCH ============ -->
+<section class="section section-tight" id="research">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="display">What you'll study</h2>
+      <p class="section-intro">Coursework covers the whole imaging system, from how a signal forms to how it's used in the clinic. Your research can sit anywhere along that chain.</p>
+    </div>
+
+    <ol class="pipeline reveal">
+      <li>
+        <span class="pipe-step">Physics</span>
+        <h3>Image formation</h3>
+        <p>How optics, ultrasound, MRI and nuclear medicine produce a signal, and where its limits are.</p>
+      </li>
+      <li>
+        <span class="pipe-step">Hardware</span>
+        <h3>Sensors and instrumentation</h3>
+        <p>Designing and optimizing the systems that capture light, sound and radiation.</p>
+      </li>
+      <li>
+        <span class="pipe-step">Computation</span>
+        <h3>Reconstruction and theory</h3>
+        <p>Inverse problems, large-scale optimization, statistics and machine learning that turn raw data into images.</p>
+      </li>
+      <li>
+        <span class="pipe-step">Application</span>
+        <h3>Translational imaging</h3>
+        <p>Moving methods into clinical and biological use through biomedical imaging and medical physics.</p>
+      </li>
+    </ol>
+
+    <div class="videos">
+      <button class="video reveal" data-yt="Akv83O0Z8LI" aria-label="Play video: photoacoustic imaging for ovarian tumor diagnosis">
+        <img src="https://i.ytimg.com/vi/Akv83O0Z8LI/hqdefault.jpg" alt="" loading="lazy">
+        <span class="video-play" aria-hidden="true"></span>
+      </button>
+      <button class="video reveal" data-yt="KTd56_2nJzc" aria-label="Play video: tour of Matthew Lew's lab">
+        <img src="https://i.ytimg.com/vi/KTd56_2nJzc/hqdefault.jpg" alt="" loading="lazy">
+        <span class="video-play" aria-hidden="true"></span>
+      </button>
+      <button class="video reveal" data-yt="Ake29hmRwFg" aria-label="Play video: tour of the WashU Medical Campus">
+        <img src="https://i.ytimg.com/vi/Ake29hmRwFg/hqdefault.jpg" alt="" loading="lazy">
+        <span class="video-play" aria-hidden="true"></span>
+      </button>
+      <p class="video-cap">Photoacoustic imaging for ovarian tumor diagnosis</p>
+      <p class="video-cap">A tour of Matthew Lew's lab</p>
+      <p class="video-cap">A tour of the Medical Campus</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CURRICULUM (light) ============ -->
+<section class="section light" id="curriculum">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="display">Curriculum and milestones</h2>
+      <p class="section-intro">72 credit hours beyond the bachelor's: at least 37 in coursework, including the 22-credit core and 12 or more in imaging electives, and at least 24 in dissertation research. Up to 24 graduate credits can transfer with approval.</p>
+    </div>
+
+    <div class="credit-bar reveal" role="img" aria-label="72 credit hours: 22 core, about 15 electives, at least 24 dissertation research, 11 additional coursework or research">
+      <div class="cb core" style="--w:22"><span>22</span><small>Core</small></div>
+      <div class="cb elec" style="--w:15"><span>15+</span><small>Electives</small></div>
+      <div class="cb res" style="--w:24"><span>24+</span><small>Research</small></div>
+      <div class="cb flex" style="--w:11"><span>11</span><small>Either</small></div>
+    </div>
+
+    <div class="roadmap reveal">
+      <article class="year">
+        <h3><span>Year 1</span> Coursework and rotations</h3>
+        <ul>
+          <li>Mathematics of Imaging Science, Probability &amp; Stochastic Processes, Biological Imaging Technology</li>
+          <li>Imaging Science seminar</li>
+          <li>Research rotations to find a lab</li>
+        </ul>
+        <p class="milestone"><b>Milestone</b> Choose a thesis adviser by the end of the first semester.</p>
+      </article>
+      <article class="year">
+        <h3><span>Year 2</span> Core and electives</h3>
+        <ul>
+          <li>Computational methods and the Practicum in Imaging Science</li>
+          <li>Imaging electives in your focus area</li>
+        </ul>
+        <p class="milestone"><b>Milestone</b> Qualifying exam in July: a written report, a 20-minute talk and questions from three faculty.</p>
+      </article>
+      <article class="year">
+        <h3><span>Year 3</span> Thesis proposal</h3>
+        <ul>
+          <li>Full-time research</li>
+          <li>Mentored teaching: one semester as an Assistant in Instruction</li>
+        </ul>
+        <p class="milestone"><b>Milestone</b> Present the thesis proposal by the end of year three.</p>
+      </article>
+      <article class="year">
+        <h3><span>Years 4–5</span> Dissertation</h3>
+        <ul>
+          <li>Research, publications and conferences</li>
+          <li>A dissertation roughly equal in scope to three strong journal papers</li>
+        </ul>
+        <p class="milestone"><b>Milestone</b> Dissertation defense. Most students finish in about five years.</p>
+      </article>
+    </div>
+
+    <div class="courses">
+      <div class="core-list reveal">
+        <h3 class="h-sm">Required core <span>22 credits</span></h3>
+        <table>
+          <tbody>
+            <tr><td class="mono">BME 5700</td><td>Mathematics of Imaging Science</td><td>3</td></tr>
+            <tr><td class="mono">ESE 5200</td><td>Probability &amp; Stochastic Processes</td><td>3</td></tr>
+            <tr><td class="mono">BME 5933</td><td>Computational Methods for Imaging Science</td><td>3</td></tr>
+            <tr><td class="mono">ESE 5994</td><td>Practicum in Imaging Science</td><td>3</td></tr>
+            <tr><td class="mono">BME 8992</td><td>Research Rotation</td><td>3</td></tr>
+            <tr><td class="mono">ESE 5981</td><td>Seminar in Imaging Science &amp; Engineering</td><td>1</td></tr>
+            <tr><td>Choose 1</td><td>Large Scale Optimization for Data Sciences (ESE 5130), Biomedical Instrumentation (BME 5440), or ESE 5932</td><td>3</td></tr>
+            <tr><td>Choose 1</td><td>Biological Imaging Technology (ESE 5890) or a physics elective</td><td>3</td></tr>
+            <tr><td>Choose 1</td><td>Machine learning elective</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="tracks reveal">
+        <h3 class="h-sm">Elective areas <span>12+ credits</span></h3>
+        <div class="tabs" role="tablist" aria-label="Elective areas">
+          <button role="tab" aria-selected="true" aria-controls="t1" id="tab1">Computational</button>
+          <button role="tab" aria-selected="false" aria-controls="t2" id="tab2">Physics</button>
+          <button role="tab" aria-selected="false" aria-controls="t3" id="tab3">Sensors</button>
+          <button role="tab" aria-selected="false" aria-controls="t4" id="tab4">Translational</button>
+          <button role="tab" aria-selected="false" aria-controls="t5" id="tab5">Medical Physics</button>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="t1" aria-labelledby="tab1">
+          <h4>Computational Imaging &amp; Theory</h4>
+          <p>Machine learning, computer vision, optimization and signal processing from Computer Science &amp; Engineering and Electrical &amp; Systems Engineering.</p>
+          <p class="mono codes">CSE 5101 · 5103 · 5105 · 5107 · 5109 · 5403 · 5406 · 5504 · 5509 · 5515 · 5606 &nbsp;/&nbsp; ESE 5230 · 5240 · 5880</p>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="t2" aria-labelledby="tab2" hidden>
+          <h4>Image Formation &amp; Imaging Physics</h4>
+          <ul class="mini">
+            <li><span class="mono">BME 5910</span> Biomedical Optics I</li>
+            <li><span class="mono">BME 5944</span> Ultrasound Imaging</li>
+            <li><span class="mono">ESE 5820</span> Fundamentals &amp; Applications of Modern Optical Imaging</li>
+          </ul>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="t3" aria-labelledby="tab3" hidden>
+          <h4>Imaging Sensors &amp; Instrumentation</h4>
+          <p>Courses on designing the hardware that captures images. The current approved list is on the requirements page.</p>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="t4" aria-labelledby="tab4" hidden>
+          <h4>Translational Biomedical Imaging</h4>
+          <p>Approved life-science courses from BME, Biology and Chemistry for bringing imaging methods into clinical and biological use.</p>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="t5" aria-labelledby="tab5" hidden>
+          <h4>Medical Physics</h4>
+          <ul class="mini">
+            <li><span class="mono">BME 5070</span> Radiobiology</li>
+            <li><span class="mono">MP 5010 · 5070 · 5080</span> Medical Physics</li>
+          </ul>
+        </div>
+        <a class="link-arrow dark" href="https://engineering.washu.edu/academics/programs/imaging-science/courses.html">Full requirements and course list</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PEOPLE ============ -->
+<section class="section" id="people">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="display">Faculty and students</h2>
+      <p class="section-intro">Your adviser can come from Radiology, Biomedical Engineering, Electrical &amp; Systems Engineering, Computer Science and other departments. Labs are on both the Danforth and Medical campuses.</p>
+    </div>
+
+    <div class="people-grid">
+      <div class="reveal">
+        <h3 class="h-sm">Program leadership</h3>
+        <ul class="roster lead-roster">
+          <li><b>Joe Culver</b><span>Co-director · Radiology, Biomedical Engineering</span></li>
+          <li><b>Jody O'Sullivan</b><span>Co-director · Electrical &amp; Systems Engineering</span></li>
+        </ul>
+
+        <h3 class="h-sm sub">Selected faculty</h3>
+        <ul class="roster cols">
+          <li><b>Mark Anastasio</b><span>Radiology, ESE</span></li>
+          <li><b>Hongyu An</b><span>Radiology, BME</span></li>
+          <li><b>Song Hu</b><span>BME</span></li>
+          <li><b>Nathan Jacobs</b><span>CSE</span></li>
+          <li><b>Abhinav Jha</b><span>BME, Radiology</span></li>
+          <li><b>Tao Ju</b><span>CSE</span></li>
+          <li><b>Matthew Lew</b><span>ESE</span></li>
+          <li><b>Christine O'Brien</b><span>BME</span></li>
+          <li><b>Barani Raman</b><span>BME</span></li>
+          <li><b>Lan Yang</b><span>ESE</span></li>
+          <li><b>Quing Zhu</b><span>BME</span></li>
+        </ul>
+        <a class="link-arrow" href="https://engineering.washu.edu/academics/programs/imaging-science/faculty.html">Full faculty directory</a>
+      </div>
+
+      <div class="reveal">
+        <h3 class="h-sm">Student community</h3>
+        <ul class="link-list">
+          <li><a href="https://sites.wustl.edu/imagingsciences/summer-math-crash-course-2/"><b>Summer Math Crash Course</b><span>A refresher before first-year classes start</span></a></li>
+          <li><a href="https://sites.wustl.edu/imagingsciences/imaging-sciences-pathway/"><b>Imaging Sciences Pathway</b><span>Pathway details on the program site</span></a></li>
+          <li><a href="https://sites.wustl.edu/imagingsciences/student-council/"><b>Imaging Science Student Council</b><span>Run by Imaging Science PhD students</span></a></li>
+          <li><a href="https://sites.wustl.edu/spectra/home/"><b>Spectra</b><span>The student-led imaging society</span></a></li>
+          <li><a href="https://sites.wustl.edu/imagingscienceseminar/"><b>Imaging Science Seminar</b><span>Recorded seminar talks</span></a></li>
+        </ul>
+
+        <h3 class="h-sm sub">Student profiles</h3>
+        <p class="students">
+          <a href="https://engineering.washu.edu/academics/programs/imaging-science/index.html">Aahana Bajracharya</a>,
+          <a href="https://engineering.washu.edu/academics/programs/imaging-science/index.html">Sneha Das Gupta</a>,
+          <a href="https://engineering.washu.edu/academics/programs/imaging-science/index.html">Katie Duncan</a>,
+          <a href="https://engineering.washu.edu/academics/programs/imaging-science/index.html">Rosie Dutt</a>,
+          <a href="https://engineering.washu.edu/academics/programs/imaging-science/index.html">Wiete Fehner</a> and
+          <a href="https://engineering.washu.edu/academics/programs/imaging-science/index.html">Yuanxin Qiu</a>
+          share their experience on the McKelvey site.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FUNDING (WashU red) ============ -->
+<section class="section funding" id="funding">
+  <div class="wrap funding-grid">
+    <div class="reveal">
+      <h2 class="display">Funding</h2>
+      <p class="lead">Every admitted PhD student is fully funded.</p>
+    </div>
+    <div class="reveal">
+      <ul class="checks">
+        <li>Full tuition</li>
+        <li>Health insurance</li>
+        <li>A 12-month stipend, adjusted every year</li>
+        <li>A free U-Pass for St. Louis MetroLink and buses</li>
+      </ul>
+      <p class="fine">Continued support depends on good academic standing and joining a research group. Your adviser then covers your stipend, tuition, insurance and fees. Outside fellowships are encouraged.</p>
+      <div class="row-links">
+        <a class="link-arrow" href="https://provost.wustl.edu/vpge/fellowships-funding-and-support/">External fellowships</a>
+        <a class="link-arrow" href="https://quadrangle.wustl.edu/">Graduate housing</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CAREERS + HISTORY ============ -->
+<section class="section" id="outcomes">
+  <div class="wrap">
+    <div class="careers-grid">
+      <div class="reveal">
+        <h2 class="display">Careers</h2>
+        <p class="section-intro">The program names these industries as destinations for imaging scientists.</p>
+      </div>
+      <ul class="industries reveal">
+        <li>Algorithm engineering</li>
+        <li>AI, robotics and autonomous vehicles</li>
+        <li>Biotechnology</li>
+        <li>Medicine and health care</li>
+        <li>National security and defense</li>
+        <li>Virtual and augmented reality</li>
+      </ul>
+    </div>
+
+    <div class="legacy reveal">
+      <h3 class="h-sm">Imaging at WashU</h3>
+      <ol class="timeline">
+        <li><span class="mono">1920s</span><p>An early X-ray study of the gallbladder.</p></li>
+        <li><span class="mono">1970s</span><p>Development of the PET scanner.</p></li>
+        <li><span class="mono">Today</span><p>73 PhD students across engineering and medicine.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ADMISSIONS ============ -->
+<section class="section light" id="apply">
+  <div class="wrap">
+    <div class="apply-grid">
+      <div class="reveal">
+        <h2 class="display">How to apply</h2>
+        <p class="lead dark">Apply directly to the PhD in Imaging Science with an undergraduate or master's degree in engineering, math, computer science, physics or another quantitative field.</p>
+        <p>Most students have backgrounds in biomedical, electrical or computer engineering, computer science or physics. Many enter with a master's degree.</p>
+        <div class="tl-ctas">
+          <a class="btn btn-red" href="https://gradadmit.wustl.edu/apply/?sr=4503835c-76a0-44d8-b086-00f19e2bb810">Start your application</a>
+          <a class="btn btn-dark-ghost" href="https://engineering.washu.edu/academics/graduate-admissions/graduate-ambassadors.html">Talk to a student ambassador</a>
+        </div>
+      </div>
+
+      <div class="cycle reveal">
+        <div class="cycle-head">
+          <h3 class="h-sm">Application dates</h3>
+          <div class="seg" role="tablist" aria-label="Entry term">
+            <button role="tab" aria-selected="true" data-term="fall">Fall entry</button>
+            <button role="tab" aria-selected="false" data-term="spring">Spring entry</button>
+          </div>
+        </div>
+        <ol class="steps" data-term="fall">
+          <li><span class="mono">Sep 1</span><b>Application opens</b></li>
+          <li class="key"><span class="mono">Dec 1</span><b>Deadline</b><small>11:59 p.m. ET</small></li>
+          <li><span class="mono">Mar 15</span><b>Decisions by</b></li>
+          <li><span class="mono">Apr 15</span><b>Reply by</b></li>
+        </ol>
+        <ol class="steps" data-term="spring" hidden>
+          <li><span class="mono">Jun 1</span><b>Application opens</b></li>
+          <li class="key"><span class="mono">Aug 1</span><b>Deadline</b><small>11:59 p.m. ET</small></li>
+          <li><span class="mono">Sep 1</span><b>Decisions by</b></li>
+          <li><span class="mono">Oct 1</span><b>Reply by</b></li>
+        </ol>
+        <a class="link-arrow dark" href="https://engineering.washu.edu/academics/graduate-admissions/deadlines.html">Official deadlines</a>
+        <p class="info-session">Information sessions are held each fall before the December 1 deadline.</p>
+      </div>
+    </div>
+
+    <div class="contacts reveal">
+      <div class="contact">
+        <h4>Stacia Burd</h4>
+        <p>Graduate Program Advisor</p>
+        <a href="mailto:staciaburd@wustl.edu">staciaburd@wustl.edu</a>
+        <a href="tel:+13149353579">314-935-3579</a>
+      </div>
+      <div class="contact">
+        <h4>Engineering Graduate Admissions</h4>
+        <p>Application questions</p>
+        <a href="mailto:engineeringgradadmissions@wustl.edu">engineeringgradadmissions@wustl.edu</a>
+        <a href="tel:+13149355830">314-935-5830</a>
+      </div>
+      <div class="contact">
+        <h4>MS in Imaging Science</h4>
+        <p>A master's program offered through Biomedical Engineering.</p>
+        <a class="link-arrow dark" href="https://bme.washu.edu/academics/graduate-programs/imaging-science.html">Master's program</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq">
+  <div class="wrap faq-wrap">
+    <div class="reveal">
+      <h2 class="display">Frequently asked questions</h2>
+      <a class="link-arrow" href="https://engineering.washu.edu/academics/programs/imaging-science/faqs.html">All FAQs</a>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>How long does the PhD take?</summary>
+        <p>There's no fixed timeline, but most students finish in about five years.</p>
+      </details>
+      <details>
+        <summary>What does "fully funded" mean?</summary>
+        <p>Your tuition is covered and you receive a stipend for living expenses, adjusted annually, plus health insurance. Once you join a lab, your thesis adviser covers these costs.</p>
+      </details>
+      <details>
+        <summary>When do I pick an adviser?</summary>
+        <p>Through research rotations in year one. You need an adviser from the Imaging Science faculty by the end of your first semester. Students without one by December 31 go on probation until May 31.</p>
+      </details>
+      <details>
+        <summary>What's the weekly time commitment?</summary>
+        <p>It's a full-time program, about 40 hours a week split between coursework and research.</p>
+      </details>
+      <details>
+        <summary>Danforth Campus or Medical Campus?</summary>
+        <p>Both. Many faculty are affiliated with the School of Medicine, so your lab may be on either campus. Students get a free U-Pass for public transit.</p>
+      </details>
+      <details>
+        <summary>Is there a teaching requirement?</summary>
+        <p>Yes. After your qualifying exam and before your defense, you complete McKelvey's mentored teaching training and one semester as an Assistant in Instruction.</p>
+      </details>
+      <details>
+        <summary>Where can I find housing and support?</summary>
+        <p>WashU's Quadrangle Housing serves graduate students, and Habif Health &amp; Wellness and the Association of Graduate Engineering Students (AGES) offer support once you're here.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="final" aria-label="Apply">
+  <canvas id="asciiFooter" aria-hidden="true"></canvas>
+  <div class="final-inner">
+    <h2 class="display">Applications for fall entry close December 1.</h2>
+    <p>Applications open September 1, and decisions are sent by March 15.</p>
+    <div class="tl-ctas">
+      <a class="btn btn-red btn-lg" href="https://gradadmit.wustl.edu/apply/?sr=4503835c-76a0-44d8-b086-00f19e2bb810">Apply to the PhD</a>
+      <a class="btn btn-ghost btn-lg" href="https://engineering.washu.edu/academics/graduate-admissions/deadlines.html">Deadlines</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <img src="images/washu-logo-white.svg" alt="WashU" width="150" height="36">
+      <p class="footer-school">McKelvey School of Engineering</p>
+      <address>MSC 1100-122-303<br>1 Brookings Drive<br>St. Louis, MO 63130-4899</address>
+    </div>
+    <div>
+      <h5>Program</h5>
+      <a href="https://engineering.washu.edu/academics/programs/imaging-science/courses.html">Requirements &amp; courses</a>
+      <a href="https://engineering.washu.edu/academics/programs/imaging-science/faculty.html">Faculty</a>
+      <a href="https://engineering.washu.edu/academics/programs/imaging-science/faqs.html">FAQ</a>
+      <a href="https://sites.wustl.edu/imagingscienceseminar/">Seminar videos</a>
+    </div>
+    <div>
+      <h5>Admissions</h5>
+      <a href="https://gradadmit.wustl.edu/apply/?sr=4503835c-76a0-44d8-b086-00f19e2bb810">Apply</a>
+      <a href="https://engineering.washu.edu/academics/graduate-admissions/deadlines.html">Deadlines</a>
+      <a href="https://engineering.washu.edu/academics/graduate-admissions/graduate-ambassadors.html">Graduate ambassadors</a>
+      <a href="https://engineering.washu.edu/offices-services/student-services/graduate-student-services/forms.html">PhD forms</a>
+    </div>
+    <div>
+      <h5>WashU</h5>
+      <a href="https://engineering.washu.edu/">McKelvey Engineering</a>
+      <a href="https://medicine.washu.edu/">School of Medicine</a>
+      <a href="https://washu.edu/">Washington University in St. Louis</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span class="mono">© Washington University in St. Louis</span>
+    <span class="mono">Student redesign concept, not an official WashU page</span>
+  </div>
+</footer>
+
+<script src="js/ascii.js?v=12"></script>
+<script src="js/main.js?v=12"></script>
+</body>
+</html>
